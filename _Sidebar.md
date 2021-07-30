@@ -1,0 +1,1 @@
+![Wexyz Wiki](https://raw.githubusercontent.com/ftvTails/ftvTails/main/wexyz%20wiki%20banner.png)
